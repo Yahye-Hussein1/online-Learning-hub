@@ -1,0 +1,294 @@
+
+/* =========================
+   1. GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+
+/* =========================
+   2. HEADER
+========================= */
+
+.header {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   3. NAVIGATION
+========================= */
+
+.navbar {
+    background-color: #243b53;
+    padding: 15px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #48cae4;
+}
+
+
+/* =========================
+   4. HERO SECTION
+========================= */
+
+.hero {
+    background-color: white;
+    padding: 65px 40px;
+    margin-top: 35px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.hero h2 {
+    color: #102a43;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   5. BUTTONS
+========================= */
+
+.primary-btn {
+    display: inline-block;
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.primary-btn:hover {
+    background-color: #065a64;
+}
+
+button {
+    font-family: inherit;
+}
+
+
+/* =========================
+   6. GENERAL SECTIONS
+========================= */
+
+.section-container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+}
+
+.section-container h2 {
+    color: #102a43;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   7. COURSE CARDS
+========================= */
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.course-card {
+    background-color: #f4f7fb;
+    padding: 25px;
+    border: 1px solid #e1e8ef;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+.course-card h3 {
+    color: #102a43;
+    margin-bottom: 12px;
+}
+
+.course-card p {
+    margin-bottom: 20px;
+}
+
+.course-btn {
+    background-color: #087e8b;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.course-btn:hover {
+    background-color: #065a64;
+}
+
+
+/* =========================
+   8. CONTACT FORM
+========================= */
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 650px;
+    margin-top: 20px;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd6e0;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    outline: 2px solid #087e8b;
+}
+
+.contact textarea {
+    resize: vertical;
+}
+
+.contact form button {
+    align-self: flex-start;
+}
+
+.message {
+    color: #087e8b;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* =========================
+   9. FOOTER
+========================= */
+
+.footer {
+    background-color: #102a43;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+
+/* =========================
+   10. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+    .nav-container {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .section-container {
+        padding: 25px;
+    }
+
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+}
